@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-
+scale=1" name="viewport"/>
+<title>Service Cards</title>
+<style>
+*{
+box-sizing:border-box
+}
+body{
+font-family:Arial;
+background:#f3f6fa;
+margin:0;
+padding:24px;
+color:#20354a
+}
+.cards{
+display:flex;
+gap:18px;
+flex-wrap:wrap
+}
+.card{
+width:260px;
+min-height:230px;
+padding:20px;
+margin:4px;
+border:1px solid #c7d5df;
+border-radius:12px;
+background:white;
+box-shadow:0 3px 10px #dce3e9
+}
+.price{
+font-size:24px;
+color:#1d5d91
+}
+button{
+background:#1d5d91;
+color:white;
+border:0;
+padding:10px 14px;
+border-radius:5px
+}
+</style>
+</head><body>
+<h1>Student Services</h1>
+<div class="cards">
+<article class="card">
+<h2>Web Design</h2>
+<p>Responsive page layout and styling.</p>
+<p class="price">?999</p><button>Learn
+more</button></article>
+<article class="card">
+<h2>Portfolio Review</h2>
+<p>Improve structure, clarity, and
+presentation.</p>
+<p class="price">$499</p>
+<button>Learn more</button>
+</article>
+<article class="card">
+<h2>Accessibility Check</h2>
+<p>Review keyboard and semantic
+accessibility.</p>
+<p class="price">$699</p>
+<button>Learn more</button>
+</article></div>
+</body></html>
